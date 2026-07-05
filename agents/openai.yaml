@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dotori File Organizer"
+  short_description: "Organize design project folders safely"
+  default_prompt: "Use $dotori-file-organizer to safely organize this design project folder into a copied, documented structure."
